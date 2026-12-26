@@ -1,0 +1,40 @@
+# Installed packages and build output
+node_modules/
+dist/
+build/
+coverage/
+*.tsbuildinfo
+
+# Secrets: never upload these
+.env
+.env.*
+!.env.example
+*.env
+hermes-token.txt
+*token*.txt
+*.pem
+*.key
+
+# Lead and client data
+data/
+*.db
+*.db-*
+*.sqlite
+*.sqlite3
+*.csv
+
+# Logs and backups
+logs/
+*.log
+backups/
+*.bak
+*.tgz
+
+# Personal and computer files
+.DS_Store
+.claude/
+.codex/
+.vscode/
+.idea/
+.railway/
+.vercel/

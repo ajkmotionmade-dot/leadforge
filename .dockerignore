@@ -1,0 +1,8 @@
+node_modules
+data
+dist
+backups
+hermes-token.txt
+.env
+*.log
+.DS_Store

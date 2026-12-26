@@ -1,0 +1,76 @@
+@import 'tailwindcss';
+@import 'leaflet/dist/leaflet.css';
+
+@theme {
+  --color-ink-950: #0b0d12;
+  --color-ink-900: #11141b;
+  --color-ink-850: #161a23;
+  --color-ink-800: #1c212c;
+  --color-ink-700: #272d3a;
+  --color-ink-600: #363d4d;
+  --color-ink-400: #8a93a6;
+  --color-ink-300: #aeb5c4;
+  --color-ink-100: #e6e9ef;
+  --color-forge-300: #fcd34d;
+  --color-forge-400: #fbbf24;
+  --color-forge-500: #f59e0b;
+  --color-forge-600: #d97706;
+  --font-sans: 'Inter', ui-sans-serif, system-ui, -apple-system, 'Segoe UI', sans-serif;
+}
+
+:root {
+  color-scheme: dark;
+}
+
+html,
+body,
+#root {
+  height: 100%;
+}
+
+body {
+  @apply bg-ink-950 text-ink-100 antialiased;
+  -webkit-tap-highlight-color: transparent;
+}
+
+::selection {
+  @apply bg-forge-500/30;
+}
+
+@utility card {
+  @apply rounded-xl border border-ink-700/70 bg-ink-900;
+}
+@utility btn {
+  @apply inline-flex items-center justify-center gap-2 rounded-lg px-3.5 py-2 text-sm font-medium whitespace-nowrap transition
+    disabled:cursor-not-allowed disabled:opacity-50 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-forge-400;
+}
+@utility btn-primary {
+  @apply btn bg-forge-500 text-ink-950 hover:bg-forge-400;
+}
+@utility btn-ghost {
+  @apply btn border border-ink-700 bg-ink-850 text-ink-100 hover:border-ink-600 hover:bg-ink-800;
+}
+@utility btn-danger {
+  @apply btn border border-red-500/40 bg-red-500/10 text-red-300 hover:bg-red-500/20;
+}
+@utility input {
+  @apply w-full rounded-lg border border-ink-700 bg-ink-950 px-3 py-2 text-sm text-ink-100 placeholder:text-ink-400
+    focus:border-forge-500 focus:outline-none focus:ring-2 focus:ring-forge-500/25;
+}
+@utility label {
+  @apply mb-1.5 block text-xs font-medium tracking-wide text-ink-300 uppercase;
+}
+
+.leaflet-container {
+  background: #11141b;
+  font-family: inherit;
+}
+.leaflet-popup-content-wrapper,
+.leaflet-popup-tip {
+  background: #161a23;
+  color: #e6e9ef;
+  border: 1px solid #272d3a;
+}
+.leaflet-popup-content a {
+  color: #fbbf24;
+}
